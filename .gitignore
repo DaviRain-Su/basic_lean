@@ -1,0 +1,8 @@
+# Lake / Lean build artifacts
+.lake/
+
+# Generated book output
+_out/
+
+# macOS
+.DS_Store
